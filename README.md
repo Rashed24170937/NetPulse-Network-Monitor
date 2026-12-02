@@ -1,3 +1,4 @@
+<img width="959" height="503" alt="Output" src="https://github.com/user-attachments/assets/6dbca386-5769-446f-a52b-c376171c068b" />
 # NetPulse — Local Network Latency & Anomaly Monitor
 
 A lightweight, Python-based network diagnostics and anomaly detection tool designed to monitor host availability, measure real-time latency jitter, and detect unusual port scanning or connection spikes across local subnets.
