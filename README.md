@@ -32,5 +32,5 @@ Standard command-line tools like `ping` or `traceroute` provide isolated snapsho
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/rashed24170937/NetPulse-Network-Monitor.git](https://github.com/rashed24170937/NetPulse-Network-Monitor.git)
-   cd NetPulse-Network-Monitor<img width="959" height="503" alt="Output" src="https://github.com/user-attachments/assets/cb836f55-e55d-4c60-977a-a745e1106704" />
+   <img width="959" height="503" alt="Output" src="https://github.com/user-attachments/assets/451766e5-f6a2-4dd4-a3e6-178baff9735f" />
 
